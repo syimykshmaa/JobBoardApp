@@ -1,0 +1,164 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #333;
+}
+
+/* Container for the app */
+.app {
+  width: 100%;
+  max-width: 960px;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* App Header */
+.app-title {
+  text-align: center;
+  font-size: 32px;
+  color: #3e4e59;
+  font-weight: 700;
+}
+
+/* Job Form Styles */
+.job-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.job-form input {
+  padding: 14px 20px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+.job-form input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.job-form .btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  align-self: flex-start;
+}
+
+.job-form .btn:hover {
+  background-color: #0056b3;
+}
+
+.job-form .btn:active {
+  background-color: #004085;
+}
+
+/* Job List Section */
+.job-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 960px) {
+  .job-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .job-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Job Card Styles */
+.job-card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.job-card h3 {
+  font-size: 18px;
+  color: #333;
+  font-weight: 600;
+}
+
+.job-card p {
+  font-size: 14px;
+  color: #777;
+  margin: 5px 0;
+}
+
+/* Job Actions Section (Edit/Delete buttons) */
+.job-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 12px;
+}
+
+.job-actions .btn {
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.job-actions .edit-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.job-actions .delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.job-actions .edit-btn:hover {
+  background-color: #218838;
+}
+
+.job-actions .delete-btn:hover {
+  background-color: #c82333;
+}
+
+.job-actions .edit-btn:active {
+  background-color: #1e7e34;
+}
+
+.job-actions .delete-btn:active {
+  background-color: #bd2130;
+}
